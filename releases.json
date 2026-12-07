@@ -1,22 +1,38 @@
 {
-    "schemaVersion":  1,
-    "updatedAt":  "2026-12-07T14:37:33Z",
-    "apps":  {
-                 "costapp":  {
-                                 "appName":  "CostApp",
-                                 "packageId":  "com.melkicompany.costapp",
-                                 "version":  "1.0.6",
-                                 "versionCode":  26,
-                                 "releaseName":  "CostApp v1.0.6",
-                                 "releaseNotes":  "توحيد معرف الحزمة وتوقيع الإصدار بمفتاح Release دائم، وتطوير نظام التحديث المركزي عبر MelkiApps-Releases مع التحقق من SHA-256، وتحسين القائمة الجانبية والوضع الأفقي.",
-                                 "publishedAt":  "2026-12-07T14:37:33Z",
-                                 "releaseUrl":  "https://github.com/smailmelki/MelkiApps-Releases/releases/tag/CostApp-v1.0.6",
-                                 "apk":  {
-                                             "fileName":  "CostApp-v1.0.6.apk",
-                                             "downloadUrl":  "https://github.com/smailmelki/MelkiApps-Releases/releases/download/CostApp-v1.0.6/CostApp-v1.0.6.apk",
-                                             "sizeBytes":  41632737,
-                                             "sha256":  "b500b6a5a2a286c83eba517c3e439c4221e278f6354fc72856c273710a7d3d1a"
-                                         }
-                             }
-             }
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-07T19:38:08Z",
+  "apps": {
+    "costapp": {
+      "appName": "CostApp",
+      "packageId": "com.melkicompany.costapp",
+      "version": "1.0.6",
+      "versionCode": 26,
+      "releaseName": "CostApp v1.0.6",
+      "releaseNotes": "توحيد معرف الحزمة وتوقيع الإصدار بمفتاح Release دائم، وتطوير نظام التحديث المركزي عبر MelkiApps-Releases مع التحقق من SHA-256، وتحسين القائمة الجانبية والوضع الأفقي.",
+      "publishedAt": "2026-12-07T14:37:33Z",
+      "releaseUrl": "https://github.com/smailmelki/MelkiApps-Releases/releases/tag/CostApp-v1.0.6",
+      "apk": {
+        "fileName": "CostApp-v1.0.6.apk",
+        "downloadUrl": "https://github.com/smailmelki/MelkiApps-Releases/releases/download/CostApp-v1.0.6/CostApp-v1.0.6.apk",
+        "sizeBytes": 41632737,
+        "sha256": "b500b6a5a2a286c83eba517c3e439c4221e278f6354fc72856c273710a7d3d1a"
+      }
+    },
+    "melkicad": {
+      "appName": "MelkiCAD",
+      "packageId": "com.smailmelki.melkicad",
+      "version": "1.1.2",
+      "versionCode": 1001002,
+      "releaseName": "MelkiCAD v1.1.2",
+      "releaseNotes": "إصدار MelkiCAD v1.1.2 الرسمي لأجهزة Android مع ربط نظام التحديث بالمستودع المركزي MelkiApps-Releases.",
+      "publishedAt": "2026-12-07T19:38:08Z",
+      "releaseUrl": "https://github.com/smailmelki/MelkiApps-Releases/releases/tag/MelkiCAD-v1.1.2",
+      "apk": {
+        "fileName": "MelkiCAD-v1.1.2.apk",
+        "downloadUrl": "https://github.com/smailmelki/MelkiApps-Releases/releases/download/MelkiCAD-v1.1.2/MelkiCAD-v1.1.2.apk",
+        "sizeBytes": 3659560,
+        "sha256": "353a684cf71d6062aba7e2413573577801c3b9b13f2202798630bef2b3bc12cd"
+      }
+    }
+  }
 }
