@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T20:22:13Z",
+  "updatedAt": "2026-12-07T20:36:04Z",
   "apps": {
     "costapp": {
       "appName": "CostApp",
@@ -21,17 +21,17 @@
     "melkicad": {
       "appName": "MelkiCAD",
       "packageId": "com.smailmelki.melkicad",
-      "version": "1.1.5",
-      "versionCode": 1001005,
-      "releaseName": "MelkiCAD v1.1.5",
-      "releaseNotes": "دعم ملفات DWG، وإصلاح فحص التحديثات الفوري بتجاوز كاش CDN وكاش عامل الخدمة داخل أندرويد.",
-      "publishedAt": "2026-12-07T20:22:13Z",
-      "releaseUrl": "https://github.com/smailmelki/MelkiApps-Releases/releases/tag/MelkiCAD-v1.1.5",
+      "version": "1.1.6",
+      "versionCode": 1001006,
+      "releaseName": "MelkiCAD v1.1.6",
+      "releaseNotes": "إصلاح مسار FileProvider لتثبيت التحديثات تلقائيًا من داخل التطبيق.",
+      "publishedAt": "2026-12-07T20:36:04Z",
+      "releaseUrl": "https://github.com/smailmelki/MelkiApps-Releases/releases/tag/MelkiCAD-v1.1.6",
       "apk": {
-        "fileName": "MelkiCAD-v1.1.5.apk",
-        "downloadUrl": "https://github.com/smailmelki/MelkiApps-Releases/releases/download/MelkiCAD-v1.1.5/MelkiCAD-v1.1.5.apk",
+        "fileName": "MelkiCAD-v1.1.6.apk",
+        "downloadUrl": "https://github.com/smailmelki/MelkiApps-Releases/releases/download/MelkiCAD-v1.1.6/MelkiCAD-v1.1.6.apk",
         "sizeBytes": 3663729,
-        "sha256": "802af7d5d1069e5634a636180210d85f8dbf7a61d807baf60ed4823e5a69b255"
+        "sha256": "2658391d25d4d85e53980c82155e7af6f3255aa63b04b514328ddf2ca9baf4f8"
       }
     }
   }
