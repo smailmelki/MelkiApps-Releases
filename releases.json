@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T19:38:08Z",
+  "updatedAt": "2026-12-07T19:54:28Z",
   "apps": {
     "costapp": {
       "appName": "CostApp",
@@ -21,17 +21,17 @@
     "melkicad": {
       "appName": "MelkiCAD",
       "packageId": "com.smailmelki.melkicad",
-      "version": "1.1.2",
-      "versionCode": 1001002,
-      "releaseName": "MelkiCAD v1.1.2",
-      "releaseNotes": "إصدار MelkiCAD v1.1.2 الرسمي لأجهزة Android مع ربط نظام التحديث بالمستودع المركزي MelkiApps-Releases.",
-      "publishedAt": "2026-12-07T19:38:08Z",
-      "releaseUrl": "https://github.com/smailmelki/MelkiApps-Releases/releases/tag/MelkiCAD-v1.1.2",
+      "version": "1.1.3",
+      "versionCode": 1001003,
+      "releaseName": "MelkiCAD v1.1.3",
+      "releaseNotes": "تبسيط نافذة التحديث والاقتصار على المعلومات الضرورية مع التنزيل والتثبيت المباشر داخل التطبيق.",
+      "publishedAt": "2026-12-07T19:54:28Z",
+      "releaseUrl": "https://github.com/smailmelki/MelkiApps-Releases/releases/tag/MelkiCAD-v1.1.3",
       "apk": {
-        "fileName": "MelkiCAD-v1.1.2.apk",
-        "downloadUrl": "https://github.com/smailmelki/MelkiApps-Releases/releases/download/MelkiCAD-v1.1.2/MelkiCAD-v1.1.2.apk",
+        "fileName": "MelkiCAD-v1.1.3.apk",
+        "downloadUrl": "https://github.com/smailmelki/MelkiApps-Releases/releases/download/MelkiCAD-v1.1.3/MelkiCAD-v1.1.3.apk",
         "sizeBytes": 3659560,
-        "sha256": "353a684cf71d6062aba7e2413573577801c3b9b13f2202798630bef2b3bc12cd"
+        "sha256": "f45079e26389418b6b733f18ce43c7da0ea7eb1e2f6b3d74816fda16c5ebd073"
       }
     }
   }
