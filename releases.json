@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T21:15:10Z",
+  "updatedAt": "2026-12-07T21:58:49Z",
   "apps": {
     "costapp": {
       "appName": "CostApp",
@@ -21,17 +21,17 @@
     "melkicad": {
       "appName": "MelkiCAD",
       "packageId": "com.smailmelki.melkicad",
-      "version": "1.1.7",
-      "versionCode": 1001007,
-      "releaseName": "MelkiCAD v1.1.7",
-      "releaseNotes": "دعم استيراد ملفات AutoCAD R13/R14 (AC1012/AC1014) بالإضافة إلى R2000 (AC1015).",
-      "publishedAt": "2026-12-07T21:15:10Z",
-      "releaseUrl": "https://github.com/smailmelki/MelkiApps-Releases/releases/tag/MelkiCAD-v1.1.7",
+      "version": "1.1.8",
+      "versionCode": 1001008,
+      "releaseName": "MelkiCAD v1.1.8",
+      "releaseNotes": "إصدار MelkiCAD v1.1.8 الرسمي لأجهزة Android.",
+      "publishedAt": "2026-12-07T21:58:49Z",
+      "releaseUrl": "https://github.com/smailmelki/MelkiApps-Releases/releases/tag/MelkiCAD-v1.1.8",
       "apk": {
-        "fileName": "MelkiCAD-v1.1.7.apk",
-        "downloadUrl": "https://github.com/smailmelki/MelkiApps-Releases/releases/download/MelkiCAD-v1.1.7/MelkiCAD-v1.1.7.apk",
-        "sizeBytes": 3663729,
-        "sha256": "cb1e92f1d4d8872612cbe01b9c1026f0b6973a92591b7e2b0d66ff957b6222dc"
+        "fileName": "MelkiCAD-v1.1.8.apk",
+        "downloadUrl": "https://github.com/smailmelki/MelkiApps-Releases/releases/download/MelkiCAD-v1.1.8/MelkiCAD-v1.1.8.apk",
+        "sizeBytes": 3659560,
+        "sha256": "f062db466d1ddd6927430067189815cc1aab831750693f5a7848766e26cc394a"
       }
     }
   }
