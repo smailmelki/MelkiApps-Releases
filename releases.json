@@ -1,5 +1,22 @@
 {
-  "schemaVersion": 1,
-  "updatedAt": "2026-12-07T00:00:00Z",
-  "apps": {}
+    "schemaVersion":  1,
+    "updatedAt":  "2026-12-07T14:37:33Z",
+    "apps":  {
+                 "costapp":  {
+                                 "appName":  "CostApp",
+                                 "packageId":  "com.melkicompany.costapp",
+                                 "version":  "1.0.6",
+                                 "versionCode":  26,
+                                 "releaseName":  "CostApp v1.0.6",
+                                 "releaseNotes":  "توحيد معرف الحزمة وتوقيع الإصدار بمفتاح Release دائم، وتطوير نظام التحديث المركزي عبر MelkiApps-Releases مع التحقق من SHA-256، وتحسين القائمة الجانبية والوضع الأفقي.",
+                                 "publishedAt":  "2026-12-07T14:37:33Z",
+                                 "releaseUrl":  "https://github.com/smailmelki/MelkiApps-Releases/releases/tag/CostApp-v1.0.6",
+                                 "apk":  {
+                                             "fileName":  "CostApp-v1.0.6.apk",
+                                             "downloadUrl":  "https://github.com/smailmelki/MelkiApps-Releases/releases/download/CostApp-v1.0.6/CostApp-v1.0.6.apk",
+                                             "sizeBytes":  41632737,
+                                             "sha256":  "b500b6a5a2a286c83eba517c3e439c4221e278f6354fc72856c273710a7d3d1a"
+                                         }
+                             }
+             }
 }
