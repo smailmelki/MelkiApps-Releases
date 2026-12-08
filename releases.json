@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T21:58:49Z",
+  "updatedAt": "2026-12-08T12:02:34Z",
   "apps": {
     "costapp": {
       "appName": "CostApp",
@@ -21,17 +21,17 @@
     "melkicad": {
       "appName": "MelkiCAD",
       "packageId": "com.smailmelki.melkicad",
-      "version": "1.1.8",
-      "versionCode": 1001008,
-      "releaseName": "MelkiCAD v1.1.8",
-      "releaseNotes": "إصدار MelkiCAD v1.1.8 الرسمي لأجهزة Android.",
-      "publishedAt": "2026-12-07T21:58:49Z",
-      "releaseUrl": "https://github.com/smailmelki/MelkiApps-Releases/releases/tag/MelkiCAD-v1.1.8",
+      "version": "1.1.9",
+      "versionCode": 1001009,
+      "releaseName": "MelkiCAD v1.1.9",
+      "releaseNotes": "إصدار MelkiCAD v1.1.9 الرسمي لأجهزة Android.",
+      "publishedAt": "2026-12-08T12:02:34Z",
+      "releaseUrl": "https://github.com/smailmelki/MelkiApps-Releases/releases/tag/MelkiCAD-v1.1.9",
       "apk": {
-        "fileName": "MelkiCAD-v1.1.8.apk",
-        "downloadUrl": "https://github.com/smailmelki/MelkiApps-Releases/releases/download/MelkiCAD-v1.1.8/MelkiCAD-v1.1.8.apk",
+        "fileName": "MelkiCAD-v1.1.9.apk",
+        "downloadUrl": "https://github.com/smailmelki/MelkiApps-Releases/releases/download/MelkiCAD-v1.1.9/MelkiCAD-v1.1.9.apk",
         "sizeBytes": 3659560,
-        "sha256": "f062db466d1ddd6927430067189815cc1aab831750693f5a7848766e26cc394a"
+        "sha256": "567870f31f2d4bc107b43d0f1b66f8154525dd8e00508eccbadcf12ddff007ef"
       }
     }
   }
