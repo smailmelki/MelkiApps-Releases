@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T13:43:00Z",
+  "updatedAt": "2026-12-09T19:23:00Z",
   "apps": {
     "costapp": {
       "appName": "CostApp",
@@ -38,21 +38,21 @@
       "appId": "com.melkismail.speedpos",
       "appName": "SpeedPOS",
       "packageId": "com.melkismail.speedpos",
-      "version": "1.4.0.0",
-      "versionCode": 5,
+      "version": "1.4.1.0",
+      "versionCode": 6,
       "platform": "android",
       "channel": "stable",
       "minimumSupportedVersion": "1.0.0.0",
       "isMandatory": false,
-      "releaseName": "SpeedPOS v1.4.0.0",
-      "releaseNotes": "إصدار SpeedPOS v1.4.0.0: شريط تنقل موحد (5 تبويبات)، إعدادات مدمجة، ربط الكتالوج الغذائي الجزائري بالمنتجات، حسابات decimal وCOGS، وتثبيت التحديثات المخصص لـ Android وWindows.",
-      "publishedAt": "2026-12-08T13:43:00Z",
-      "releaseUrl": "https://github.com/smailmelki/MelkiApps-Releases/releases/tag/SpeedPOS-v1.4.0.0",
+      "releaseName": "SpeedPOS v1.4.1.0",
+      "releaseNotes": "إصدار SpeedPOS v1.4.1.0 (Build 6): بناء Release محدّث لأجهزة Android مع نظام التحديث المخصص، القاعدة الغذائية الجزائرية، شريط التنقل الموحد (5 تبويبات)، والإعدادات المدمجة.",
+      "publishedAt": "2026-12-09T19:23:00Z",
+      "releaseUrl": "https://github.com/smailmelki/MelkiApps-Releases/releases/tag/SpeedPOS-v1.4.1.0",
       "apk": {
-        "fileName": "SpeedPOS-v1.4.0.0.apk",
-        "downloadUrl": "https://github.com/smailmelki/MelkiApps-Releases/releases/download/SpeedPOS-v1.4.0.0/SpeedPOS-v1.4.0.0.apk",
+        "fileName": "SpeedPOS-v1.4.1.0.apk",
+        "downloadUrl": "https://github.com/smailmelki/MelkiApps-Releases/releases/download/SpeedPOS-v1.4.1.0/SpeedPOS-v1.4.1.0.apk",
         "sizeBytes": 84539275,
-        "sha256": "4b2f60bc3c8e108be3073487767b0699e613d465bd193f599875170795a9833e"
+        "sha256": "1d02e9b5f1e3d9d0396fd41ac052a9cbe9cee0481115fdf29720a59bc1b1da97"
       }
     }
   }
