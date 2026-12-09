@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T19:23:00Z",
+  "updatedAt": "2026-12-09T20:48:00Z",
   "apps": {
     "costapp": {
       "appName": "CostApp",
@@ -38,21 +38,21 @@
       "appId": "com.melkismail.speedpos",
       "appName": "SpeedPOS",
       "packageId": "com.melkismail.speedpos",
-      "version": "1.4.1.0",
-      "versionCode": 6,
+      "version": "1.4.2.0",
+      "versionCode": 7,
       "platform": "android",
       "channel": "stable",
       "minimumSupportedVersion": "1.0.0.0",
       "isMandatory": false,
-      "releaseName": "SpeedPOS v1.4.1.0",
-      "releaseNotes": "إصدار SpeedPOS v1.4.1.0 (Build 6): بناء Release محدّث لأجهزة Android مع نظام التحديث المخصص، القاعدة الغذائية الجزائرية، شريط التنقل الموحد (5 تبويبات)، والإعدادات المدمجة.",
-      "publishedAt": "2026-12-09T19:23:00Z",
-      "releaseUrl": "https://github.com/smailmelki/MelkiApps-Releases/releases/tag/SpeedPOS-v1.4.1.0",
+      "releaseName": "SpeedPOS v1.4.2.0",
+      "releaseNotes": "إصدار SpeedPOS v1.4.2.0 (Build 7 - ARM64): تقليص حجم APK من 84.5 MB إلى 24.5 MB، إصلاح ظهور أيقونة التطبيق، إصلاح طباعة الفواتير وQR على Android ودعم 58mm/80mm، وإضافة GitHub Actions للنشر التلقائي.",
+      "publishedAt": "2026-12-09T20:48:00Z",
+      "releaseUrl": "https://github.com/smailmelki/MelkiApps-Releases/releases/tag/SpeedPOS-v1.4.2.0",
       "apk": {
-        "fileName": "SpeedPOS-v1.4.1.0.apk",
-        "downloadUrl": "https://github.com/smailmelki/MelkiApps-Releases/releases/download/SpeedPOS-v1.4.1.0/SpeedPOS-v1.4.1.0.apk",
-        "sizeBytes": 84539275,
-        "sha256": "1d02e9b5f1e3d9d0396fd41ac052a9cbe9cee0481115fdf29720a59bc1b1da97"
+        "fileName": "SpeedPOS-v1.4.2.0.apk",
+        "downloadUrl": "https://github.com/smailmelki/MelkiApps-Releases/releases/download/SpeedPOS-v1.4.2.0/SpeedPOS-v1.4.2.0.apk",
+        "sizeBytes": 25714423,
+        "sha256": "f463860b0e7efbb4fb1af0d792a1e55b19315a5dbb87f817c5b42e5c05f0479c"
       }
     }
   }
