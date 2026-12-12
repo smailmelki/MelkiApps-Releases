@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T08:39:05Z",
+  "updatedAt": "2026-12-12T20:00:32Z",
   "apps": {
     "costapp": {
       "appName": "CostApp",
@@ -38,21 +38,21 @@
       "appId": "com.melkismail.speedpos",
       "appName": "SpeedPOS",
       "packageId": "com.melkismail.speedpos",
-      "version": "1.4.3.0",
-      "versionCode": 8,
+      "version": "1.4.4.0",
+      "versionCode": 9,
       "platform": "android",
       "channel": "stable",
       "minimumSupportedVersion": "1.0.0.0",
       "isMandatory": false,
-      "releaseName": "SpeedPOS v1.4.3.0",
-      "releaseNotes": "إصدار SpeedPOS v1.4.3.0 (Build 8 - ARM64): توحيد الحسابات المالية، تزامن المخزون والصندوق، إصلاح الطباعة الحرارية وتقرير Z وتقرير الفترة، تشفير كلمات المرور، وإصلاح الاتصال بقاعدة البيانات واستيراد CSV.",
-      "publishedAt": "2026-12-10T08:39:05Z",
-      "releaseUrl": "https://github.com/smailmelki/MelkiApps-Releases/releases/tag/SpeedPOS-v1.4.3.0",
+      "releaseName": "SpeedPOS v1.4.4.0",
+      "releaseNotes": "إصدار SpeedPOS v1.4.4.0 (Build 9 - ARM64): إعادة تصميم شاملة للواجهات وفق نظام تصميم موحد (Professional Minimal UI)، شاشة المنتجات، المبيعات والمشتريات، لوحة التحكم الرئيسية، ونوافذ تأكيد الحذف الموحدة.",
+      "publishedAt": "2026-12-12T20:00:32Z",
+      "releaseUrl": "https://github.com/smailmelki/MelkiApps-Releases/releases/tag/SpeedPOS-v1.4.4.0",
       "apk": {
-        "fileName": "SpeedPOS-v1.4.3.0.apk",
-        "downloadUrl": "https://github.com/smailmelki/MelkiApps-Releases/releases/download/SpeedPOS-v1.4.3.0/SpeedPOS-v1.4.3.0.apk",
-        "sizeBytes": 25726711,
-        "sha256": "ed9a80d510c81d387142d69f4bbdf942d97ef36f478d630cd495a6c0cefdf2bf"
+        "fileName": "SpeedPOS-v1.4.4.0.apk",
+        "downloadUrl": "https://github.com/smailmelki/MelkiApps-Releases/releases/download/SpeedPOS-v1.4.4.0/SpeedPOS-v1.4.4.0.apk",
+        "sizeBytes": 25825015,
+        "sha256": "c5ed64367485c4836edb44d17d957d2fceabad9531356ecc6b7ad92f91719960"
       }
     }
   }
