@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T21:34:26Z",
+  "updatedAt": "2026-12-22T19:52:19Z",
   "apps": {
     "costapp": {
       "appName": "CostApp",
@@ -59,19 +59,19 @@
       "appId": "com.melkicompany.masrofi",
       "appName": "ExpenseApp",
       "packageId": "com.melkicompany.masrofi",
-      "version": "1.3.4",
-      "versionCode": 8,
+      "version": "1.3.5",
+      "versionCode": 9,
       "platform": "android",
       "channel": "stable",
-      "releaseName": "ExpenseApp v1.3.4",
-      "releaseNotes": "إصدار ExpenseApp v1.3.4 (Build 8): إصلاح عرض أسماء الفئات العربية في الرسم البياني بصفحة تفاصيل الشهر على Android دون انعكاس أفقي، مع المحافظة على الترتيب البصري للأعمدة وتصميم الرسم الحالي.",
-      "publishedAt": "2026-12-20T21:34:26Z",
-      "releaseUrl": "https://github.com/smailmelki/MelkiApps-Releases/releases/tag/ExpenseApp-v1.3.4",
+      "releaseName": "ExpenseApp v1.3.5",
+      "releaseNotes": "إصدار ExpenseApp v1.3.5 (Build 9): إضافة خاصية البحث عن المصاريف بين تاريخين داخل صفحة الإحصائيات عبر جميع السنوات، مع حساب إجمالي الفترة وعدد العمليات بدقة decimal ودعم اللغتين العربية والإنجليزية.",
+      "publishedAt": "2026-12-22T19:52:19Z",
+      "releaseUrl": "https://github.com/smailmelki/MelkiApps-Releases/releases/tag/ExpenseApp-v1.3.5",
       "apk": {
-        "fileName": "ExpenseApp-v1.3.4.apk",
-        "downloadUrl": "https://github.com/smailmelki/MelkiApps-Releases/releases/download/ExpenseApp-v1.3.4/ExpenseApp-v1.3.4.apk",
-        "sizeBytes": 41275950,
-        "sha256": "a0ad5a4949e23d6b366c336cafb8550d8c89e064232f9e0256a11721e52fc3dc"
+        "fileName": "ExpenseApp-v1.3.5.apk",
+        "downloadUrl": "https://github.com/smailmelki/MelkiApps-Releases/releases/download/ExpenseApp-v1.3.5/ExpenseApp-v1.3.5.apk",
+        "sizeBytes": 41692616,
+        "sha256": "d0a8bb7d05fe443a16a470f42a9d2dc9b253005c4e4aa4ad8c4124a103a1babc"
       }
     }
   }
