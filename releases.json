@@ -1,6 +1,6 @@
 {
     "schemaVersion":  1,
-    "updatedAt":  "2026-12-27T19:31:10Z",
+    "updatedAt":  "2026-12-27T20:11:39Z",
     "apps":  {
                  "costapp":  {
                                  "appName":  "CostApp",
@@ -78,19 +78,19 @@
                                        "appId":  "com.thomson.remote",
                                        "appName":  "ThomsonRemote",
                                        "packageId":  "com.thomson.remote",
-                                       "version":  "1.0.0",
-                                       "versionCode":  6,
+                                       "version":  "1.0.1",
+                                       "versionCode":  7,
                                        "platform":  "android",
                                        "channel":  "stable",
-                                       "releaseName":  "ThomsonRemote v1.0.0",
-                                       "releaseNotes":  "إصدار ThomsonRemote v1.0.0 (Build 6): تطبيق Android أصلي للتحكم في تلفاز Thomson Android TV عبر بروتوكول Android TV Remote Protocol v2، مع شاشة تحكم موحدة (D-Pad / Mouse / Touchpad)، أزرار الوسائط، البحث الصوتي، لوحة مفاتيح عربية وإنجليزية (IME)، اختصارات التطبيقات، تشخيص Bluetooth وWake-on-LAN، وإصلاح جذري لانهيار الإعدادات. موقّع رقمياً ومبني عبر GitHub Actions من فرع ClaudDev.",
-                                       "publishedAt":  "2026-12-27T19:31:10Z",
-                                       "releaseUrl":  "https://github.com/smailmelki/MelkiApps-Releases/releases/tag/ThomsonRemote-v1.0.0",
+                                       "releaseName":  "ThomsonRemote v1.0.1",
+                                       "releaseNotes":  "إصدار ThomsonRemote v1.0.1 (Build 7): إصلاح مشكلة لوحة المفاتيح وإرسال النصوص إلى خانة البحث على تلفاز Android TV (فصل عدّادات IME لمنع تسرّب القيم بين التطبيقات، تأخير 250ms قبل ENTER، إظهار أخطاء remote_error، عدم مسح النص عند الفشل، بطاقة تشخيص مباشرة لحالة خانة الإدخال والعدّادات)، وإضافة زر «بحث مباشر في YouTube» عبر AppLink بالعربية والإنجليزية.",
+                                       "publishedAt":  "2026-12-27T20:11:39Z",
+                                       "releaseUrl":  "https://github.com/smailmelki/MelkiApps-Releases/releases/tag/ThomsonRemote-v1.0.1",
                                        "apk":  {
-                                                   "fileName":  "ThomsonRemote-v1.0.0.apk",
-                                                   "downloadUrl":  "https://github.com/smailmelki/MelkiApps-Releases/releases/download/ThomsonRemote-v1.0.0/ThomsonRemote-v1.0.0.apk",
-                                                   "sizeBytes":  50992075,
-                                                   "sha256":  "3df70dfa703ef687fb28a7d2a16cb2e6d9a3ade1855a0b7a1daf0705ed1f54ec"
+                                                   "fileName":  "ThomsonRemote-v1.0.1.apk",
+                                                   "downloadUrl":  "https://github.com/smailmelki/MelkiApps-Releases/releases/download/ThomsonRemote-v1.0.1/ThomsonRemote-v1.0.1.apk",
+                                                   "sizeBytes":  51013711,
+                                                   "sha256":  "26e5ab86932be1e7f98801df53e9cd16560e8ccb88dbf6ff5e1f287a2edd55bc"
                                                }
                                    }
              }
