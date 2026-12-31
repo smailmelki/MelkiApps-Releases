@@ -1,6 +1,6 @@
 {
     "schemaVersion":  1,
-    "updatedAt":  "2026-12-27T20:11:39Z",
+    "updatedAt":  "2026-12-31T13:47:28Z",
     "apps":  {
                  "costapp":  {
                                  "appName":  "CostApp",
@@ -92,6 +92,25 @@
                                                    "sizeBytes":  51013711,
                                                    "sha256":  "26e5ab86932be1e7f98801df53e9cd16560e8ccb88dbf6ff5e1f287a2edd55bc"
                                                }
-                                   }
+                                   },
+                 "reminderintervalapp":  {
+                                             "appId":  "com.melki.reminderinterval",
+                                             "appName":  "ReminderIntervalApp",
+                                             "packageId":  "com.melki.reminderinterval",
+                                             "version":  "1.0.4",
+                                             "versionCode":  5,
+                                             "platform":  "android",
+                                             "channel":  "stable",
+                                             "releaseName":  "ReminderIntervalApp v1.0.4",
+                                             "releaseNotes":  "إصدار ReminderIntervalApp (تذكيري) v1.0.4 (Build 5): إضافة ميزة أوقات عمل التذكير لتشغيل التذكير خلال فترة زمنية يومية محددة فقط (بما يشمل الفترات التي تعبر منتصف الليل)، مع أزرار اختيار سريع (النهار، العمل، ممتد) ومنتقيا وقت للبداية والنهاية وعرض حالة «في انتظار الفترة»، واحترام أوقات العمل في AlarmReceiver وعند إعادة التشغيل أو تغيير الوقت/المنطقة الزمنية وفي نص الإشعار.",
+                                             "publishedAt":  "2026-12-31T13:47:28Z",
+                                             "releaseUrl":  "https://github.com/smailmelki/MelkiApps-Releases/releases/tag/ReminderIntervalApp-v1.0.4",
+                                             "apk":  {
+                                                         "fileName":  "ReminderIntervalApp-v1.0.4.apk",
+                                                         "downloadUrl":  "https://github.com/smailmelki/MelkiApps-Releases/releases/download/ReminderIntervalApp-v1.0.4/ReminderIntervalApp-v1.0.4.apk",
+                                                         "sizeBytes":  29482278,
+                                                         "sha256":  "769c129a69dd9c18fd7239c51429b8ffabf691d87b74662fa08b0bf346cbe45a"
+                                                     }
+                                         }
              }
 }
